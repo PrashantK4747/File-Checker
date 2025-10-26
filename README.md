@@ -1,6 +1,7 @@
 # FileChecker Project
 
-A Python project for checking files.
+FileChecker is a lightweight desktop application that helps you quickly analyze the space usage of files and folders on your system. With a simple graphical interface, it allows users to see how storage is distributed and identify which files are consuming the most space.
+
 ## System Requirements
 
 - **Operating System:** Windows 10/11 (recommended), or Linux/Mac (with Python 3.7+)
@@ -78,5 +79,6 @@ python file_checker.py --path ./myfolder --report summary.txt
 5. Open a pull request
 
 ## Contact
+
 
 For questions or suggestions, open an issue or contact [prashantk4747@gmail.com]
